@@ -1,0 +1,5 @@
+packages:
+  - reproduction-app
+publicHoistPattern:
+  - "*require-in-the-middle*"
+  - "*import-in-the-middle*"
